@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Alat kerja agent lokal — bukan bagian dari proyek
+.agents/
